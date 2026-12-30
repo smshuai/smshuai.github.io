@@ -70,6 +70,36 @@ horizontal: false
       <th>Next Position</th>
     </tr>
     <tr>
+      <td>Chenchen Ma</td>
+      <td>2022.09-2026.06</td>
+      <td>PhD Student</td>
+      <td>Shenzhen University of Advanced Technology (Postdoc)</td>
+    </tr>
+    <tr>
+      <td>Xiyue Chen</td>
+      <td>2023.09-2026.06</td>
+      <td>MSc Student</td>
+      <td>Shanghai Jiao Tong University (PhD Student)</td>
+    </tr>
+    <tr>
+      <td>Jiaxuan Li</td>
+      <td>2023.09-2026.06</td>
+      <td>MSc Student</td>
+      <td>Peking University (PhD Student)</td>
+    </tr>
+    <tr>
+      <td>Najeeb Ullah Shah</td>
+      <td>2024.09-2026.12</td>
+      <td>Postdoc</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>Jingwei Zhang</td>
+      <td>2025.01-2026.11</td>
+      <td>Visiting PhD Student</td>
+      <td>Max Planck Institute of Psychiatry</td>
+    </tr>
+    <tr>
       <td>Diehui Hu</td>
       <td>2022.09-2025.06</td>
       <td>MSc Student</td>

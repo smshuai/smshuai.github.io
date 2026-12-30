@@ -126,6 +126,8 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor
+  - '*.docx'
+  - member_forms
 keep_files:
   - CNAME
   - .nojekyll
