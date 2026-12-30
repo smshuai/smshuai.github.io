@@ -8,6 +8,6 @@ bio_cn: >
     明洁于2024年夏天从华中农业大学取得生物信息学学士学位，并有幸加入COmics Lab这个科研大家庭。她对于生物信息学抱有极大的热忱，渴望去探索人类的边界。在生活中，她喜欢打游戏，打羽毛球以及刷美剧，她非常喜欢小猫小狗大猫大狗和一切可爱的事物！
 img: /assets/avatar/mingjie-jbl.jpg
 email: mjzbioinfo666@gmail.com
-importance: 36
+importance: 11
 ---
 
